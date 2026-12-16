@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/git-pkgs/purl v0.3.0
 	github.com/git-pkgs/scan v0.1.1
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 )
 
 require (
