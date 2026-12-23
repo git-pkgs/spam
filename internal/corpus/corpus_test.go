@@ -62,7 +62,7 @@ func TestPackageURLs(t *testing.T) {
 		{"synthetic", "example", "1", "pkg:synthetic/example@1"},
 		{"", "example", "1", ""},
 		{"npm", "", "1", ""},
-		{"swift", "scope.package", "1", ""},
+		{"swift", "package", "1", ""},
 	}
 	for _, tc := range cases {
 		entry := corpus.Entry{Registry: tc.registry, Name: tc.name, Version: tc.version}

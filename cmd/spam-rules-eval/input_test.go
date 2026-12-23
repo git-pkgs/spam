@@ -84,7 +84,7 @@ func TestOmitsUnrepresentableIdentity(t *testing.T) {
 		t.Fatal(err)
 	}
 	path := filepath.Join(dir, "catalog.json")
-	data := []byte(`[{"registry":"swift","name":"scope.package","version":"1","documents":[{"path":"doc.txt","member":"README.md"}]}]`)
+	data := []byte(`[{"registry":"swift","name":"package","version":"1","documents":[{"path":"doc.txt","member":"README.md"}]}]`)
 	if err := os.WriteFile(path, data, 0o600); err != nil {
 		t.Fatal(err)
 	}
