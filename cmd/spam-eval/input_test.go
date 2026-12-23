@@ -29,7 +29,7 @@ func TestOmitsUnrepresentableIdentity(t *testing.T) {
 	dir := t.TempDir()
 	writeFile(t, filepath.Join(dir, "doc.txt"), []byte("library documentation"))
 	path := filepath.Join(dir, "catalog.json")
-	writeFile(t, path, []byte(`[{"registry":"swift","name":"scope.package","version":"1","documents":[{"path":"doc.txt","member":"README.md"}]}]`))
+	writeFile(t, path, []byte(`[{"registry":"swift","name":"package","version":"1","documents":[{"path":"doc.txt","member":"README.md"}]}]`))
 	var stdout bytes.Buffer
 	if err := run([]string{corpusFlag, path}, &stdout); err != nil {
 		t.Fatal(err)
